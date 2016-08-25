@@ -1,14 +1,20 @@
 # Planning du projet
 
+### ASAP
+* Nom d'équipe
+* Protocoles série : conception et implémentation
+
 ## Fin septembre 2016
 * Règlement d'Eurobot
 
-## Deadline mi-décembre 2016
+## Mi-décembre 2016
 ### SG
 * Conception mécanique finie
 * Conception électronique finie
 * Stratégie du match finie : que faire et comment
 * Code bas niveau : 80%
+### PF
+* Version 1.0
 
 ## Plus tard
 ### SG
@@ -16,3 +22,6 @@
 * Assemblage de l'électronique
 * Assemblage de la mécanique
 * Code bas niveau finie
+* Scripts
+### PF
+* Version finale
