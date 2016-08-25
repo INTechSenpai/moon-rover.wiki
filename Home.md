@@ -13,6 +13,7 @@
 * Conception électronique finie
 * Stratégie du match finie : que faire et comment
 * Code bas niveau : 80%
+
 ### PF
 * Version 1.0
 
@@ -23,5 +24,6 @@
 * Assemblage de la mécanique
 * Code bas niveau finie
 * Scripts
+
 ### PF
 * Version finale
