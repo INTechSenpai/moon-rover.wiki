@@ -1,5 +1,3 @@
-#TechTheSailorMoon
-
 # Planning du projet
 
 ### ASAP
