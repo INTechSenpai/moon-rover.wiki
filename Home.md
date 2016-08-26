@@ -1,7 +1,8 @@
+#TechTheSailorMoon
+
 # Planning du projet
 
 ### ASAP
-* Nom d'équipe
 * Protocoles série : conception et implémentation
 
 ## Fin septembre 2016
