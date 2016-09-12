@@ -1,7 +1,7 @@
 # Planning du projet
 
-### ASAP
-* Protocoles série : conception et implémentation
+## Terminé
+* Protocoles série (couche trame) : conception et implémentation
 
 ## Fin septembre 2016
 * Règlement d'Eurobot
@@ -12,6 +12,7 @@
 * Conception électronique finie
 * Stratégie du match finie : que faire et comment
 * Code bas niveau : 80%
+* Protocole couche ordre : conception et implémentation
 
 ### PF
 * Version 1.0
