@@ -16,6 +16,7 @@
 * 0.6 : scripts
 *   0.6.1 : balles
 *   0.6.2 : cylindre
+
 ### Bonus
 * 0.7 : contrôle direct (accélération, volant) par appli Android
 * 0.8 : contrôle haut niveau (avec carte dynamique) par appli Android
