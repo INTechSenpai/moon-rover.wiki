@@ -9,7 +9,7 @@
 ## Roadmap Java
 * 0.1 : protocole série
 * 0.2 : pathfinding fonctionnel
-*   0.2.1 : pathfinding optimisé
+*   0.2.1 : pathfinding optimisé (réécriture de PriorityQueue ?)
 * 0.3 : intégrations capteurs
 * 0.4 : remplacer l'arc cubique
 * 0.5 : recalage dynamique
