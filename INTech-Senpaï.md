@@ -8,18 +8,19 @@
 
 ## Roadmap Java
 * 0.1 : protocole série
-* 0.2 : pathfinding fonctionnel
-*   0.2.1 : pathfinding optimisé (réécriture de PriorityQueue ?)
-* 0.3 : intégrations capteurs
-* 0.4 : remplacer l'arc cubique
-* 0.5 : recalage dynamique
-* 0.6 : scripts
-*   0.6.1 : balles
-*   0.6.2 : cylindre
+* 0.2 : affichage
+* 0.3 : pathfinding fonctionnel
+*   0.3.1 : pathfinding optimisé (réécriture de PriorityQueue ?)
+* 0.4 : intégrations capteurs
+* 0.5 : remplacer l'arc cubique
+* 0.6 : recalage dynamique
+* 0.7 : scripts
+*   0.7.1 : balles
+*   0.7.2 : cylindre
 
 ### Bonus
-* 0.7 : contrôle direct (accélération, volant) par appli Android
-* 0.8 : contrôle haut niveau (avec carte dynamique) par appli Android
+* 0.8 : contrôle direct (accélération, volant) par appli Android
+* 0.9 : contrôle haut niveau (avec carte dynamique) par appli Android
 
 ## Mi-décembre 2016
 ### SG
