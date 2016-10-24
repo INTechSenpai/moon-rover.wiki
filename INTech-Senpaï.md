@@ -14,9 +14,7 @@
 * 0.4 : intégrations capteurs
 * 0.5 : courbe de Bézier, arrêt sur un cercle
 * 0.6 : recalage dynamique
-* 0.7 : scripts
-*   0.7.1 : balles
-*   0.7.2 : cylindre
+* 0.7 : scripts (balles)
 
 ### Bonus
 * 0.8 : contrôle direct (accélération, volant) par appli Android
