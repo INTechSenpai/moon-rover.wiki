@@ -10,14 +10,15 @@
 * 0.1 : protocole série
 * 0.2 : affichage
 * 0.3 : pathfinding + replanification fonctionnels et rapides
-* 0.4 : courbe de Bézier, arrêt sur un cercle
+* 0.4 : courbe de Bézier
 * 0.5 : intégrations capteurs
-* 0.6 : recalage dynamique
-* 0.7 : scripts (balles)
+* 0.6 : PF avec arrêt sur un cercle
+* 0.7 : recalage dynamique
+* 0.8 : scripts (balles)
 
 ### Bonus
-* 0.8 : contrôle direct (accélération, volant) par appli Android
-* 0.9 : contrôle haut niveau (avec carte dynamique) par appli Android
+* 0.9 : contrôle direct (accélération, volant) par appli Android
+* 0.10 : contrôle haut niveau (avec carte dynamique) par appli Android
 
 ## Mi-décembre 2016
 ### SG
