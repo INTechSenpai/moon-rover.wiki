@@ -14,12 +14,10 @@
 * 0.5 : intégrations capteurs
 * 0.6 : PF avec arrêt sur un cercle
 * 0.7 : recalage dynamique
-* 0.8 : scripts (balles)
-* 0.9 : symétrie
-
-### Bonus
-* 0.10 : contrôle direct (accélération, volant) par appli Android
-* 0.11 : contrôle haut niveau (avec carte dynamique) par appli Android
+* 0.8 : précalcul de trajets
+* 0.9 : scripts (balles)
+* 0.10 : stratégie
+* 0.11 : symétrie
 
 ## Mi-décembre 2016
 ### SG
