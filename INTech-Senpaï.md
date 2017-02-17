@@ -1,8 +1,5 @@
 # Planning du projet
 
-## Terminé
-* Protocoles série (couche trame) : conception et implémentation
-
 ## Fin septembre 2016
 * Règlement d'Eurobot
 
