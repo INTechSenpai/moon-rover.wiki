@@ -11,10 +11,10 @@
 * 0.5 : intégrations capteurs
 * 0.6 : PF avec arrêt sur un cercle
 * 0.7 : recalage dynamique
-* 0.8 : précalcul de trajets
-* 0.9 : scripts (balles)
-* 0.10 : stratégie
-* 0.11 : symétrie
+* 0.8 : symétrie
+* 0.9 : précalcul de trajets
+* 0.10 : scripts (balles)
+* 0.11 : stratégie
 
 ## Mi-décembre 2016
 ### SG
