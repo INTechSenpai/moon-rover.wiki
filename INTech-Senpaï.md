@@ -13,8 +13,9 @@
 * 0.7 : recalage dynamique
 * 0.8 : symétrie
 * 0.9 : précalcul de trajets
-* 0.10 : scripts (balles)
-* 0.11 : stratégie
+* 0.10 : serveur d'affichage
+* 0.11 : scripts (balles)
+* 0.12 : stratégie
 
 ## Mi-décembre 2016
 ### SG
