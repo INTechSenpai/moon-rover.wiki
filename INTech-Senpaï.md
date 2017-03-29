@@ -12,8 +12,8 @@
 * 0.6 : PF avec arrêt sur un cercle
 * 0.7 : recalage dynamique
 * 0.8 : symétrie
-* 0.9 : précalcul de trajets
-* 0.10 : serveur d'affichage
+* 0.9 : serveur d'affichage
+* 0.10 : précalcul de trajets
 * 0.11 : scripts (balles)
 * 0.12 : stratégie
 
