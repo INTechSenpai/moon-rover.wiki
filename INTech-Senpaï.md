@@ -14,9 +14,9 @@
 * 0.8 : symétrie
 * 0.9 : serveur d'affichage
 * 0.10 : précalcul de trajets
-* 0.11 : robot homologuable
-* 0.12 : scripts
-* 0.13 : stratégie
+* 0.11 : scripts
+* 1.0 : robot homologuable
+* 1.1 : stratégie
 
 ## Mi-décembre 2016
 ### SG
